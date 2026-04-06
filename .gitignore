@@ -1,0 +1,5 @@
+.env
+extensions/phantom/
+extensions/*.crx
+chrome-data/
+*.log
